@@ -30,39 +30,41 @@
     "presets": [
       "@babel/preset-env",
       "@babel/preset-react"
-    ],
-    "plugins": [
-      "@babel/plugin-proposal-class-properties"
     ]
   },
   "dependencies": {
     "html2canvas": "^1.0.0-rc.5",
     "json-digger": "^1.1.5",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.1",
+    "prop-types": "^15.8.1",
     "rxjs": "^6.5.4"
   },
   "devDependencies": {
-    "@babel/cli": "^7.19.3",
-    "@babel/preset-react": "^7.8.0",
-    "react": "^16.12.0",
-    "react-dom": "^16.12.0",
-    "react-router-dom": "^5.1.2",
-    "react-scripts": "5.0.1",
-    "uuid": "^7.0.2"
+    "@babel/cli": "^7.28.0",
+    "@babel/core": "^7.29.6",
+    "@babel/preset-env": "^7.29.0",
+    "@babel/preset-react": "^7.28.0",
+    "@testing-library/react": "^12.1.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "react-router-dom": "^5.3.4",
+    "uuid": "^14.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "react": ">=16.12.0",
     "react-dom": ">=16.12.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "publish:npm": "rm -rf dist && mkdir dist &&  babel src/components -d dist --copy-files"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
   },
   "browserslist": {
     "production": [
